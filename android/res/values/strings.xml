@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name" translatable="false">BIONICLE</string>
+  <string name="shader_seed_digest" translatable="false" />
+  <string name="eop_version" translatable="false">v0.1.21</string>
+  <string name="kami_version" translatable="false">main @ 5edcd97</string>
+  <string-array name="game_ids" translatable="false">
+    <item>GVOE69</item>
+  </string-array>
+  <string-array name="game_titles" translatable="false">
+    <item>BIONICLE</item>
+  </string-array>
+  <string-array name="game_dols" translatable="false">
+    <item>98a1ac10e1f2be00b1ab489ee2afd936fc92aaa9982b7ee2d981e6b264a72a9c</item>
+  </string-array>
+  <string-array name="game_rels" translatable="false">
+    <item />
+  </string-array>
+  <string-array name="game_idles" translatable="false">
+    <item />
+  </string-array>
+  <string-array name="game_shader_seeds" translatable="false">
+    <item />
+  </string-array>
+  <integer-array name="game_fps" translatable="false">
+    <item>0</item>
+  </integer-array>
+</resources>

@@ -1,0 +1,26 @@
+{
+  "title": "BIONICLE",
+  "slug": "bionicle-gvoe69",
+  "version": "0.1.0",
+  "android_package": "org.nimbusrecomp.bionicle",
+  "games": [
+    {
+      "id": "GVOE69",
+      "title": "BIONICLE",
+      "console": "gc",
+      "main_dol_sha256": "98a1ac10e1f2be00b1ab489ee2afd936fc92aaa9982b7ee2d981e6b264a72a9c",
+      "target_fps": 0,
+      "idle": "",
+      "lift": {
+        "folder": "lift",
+        "options": [
+          "--pipeline",
+          "chain",
+          "--opt",
+          "O2"
+        ],
+        "disc_files": []
+      }
+    }
+  ]
+}
