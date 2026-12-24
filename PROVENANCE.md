@@ -6,13 +6,13 @@
 
 `build.py` checks the game ID and `main.dol` before it uses a disc.
 
-## Finished programs, version 0.1.0
+## Finished programs, version 0.1.1
 
 | System | File | SHA-256 |
 | :--- | :--- | :--- |
-| Linux x86-64 | `bionicle-gvoe69-linux-x86_64.run` | `b5a06d5364b20befd4e2bd0004fce7d0e557e0a755d724098c30881be74b9046` |
-| Windows x64 | `bionicle-gvoe69-windows-x86_64.exe` | `b959b6383cafbe660dc657a52c9e3f634da76144941dec178705f0684eba4d37` |
-| Android arm64 | `bionicle-gvoe69-android-arm64.apk` | `b67e7d27fbb55140ee88ddc29a9ea12e16f982e34f3a5fa1b9c6d8ce6681f156` |
+| Linux x86-64 | `bionicle-gvoe69-linux-x86_64.run` | `1b53f809b7a2d4ec99db557008ae7e8f7a6b3559bc394064cd71753055806bfb` |
+| Windows x64 | `bionicle-gvoe69-windows-x86_64.exe` | `4b9a49ab74b8663650985f26286d475f48980e68cd71df9e8ec540714a60e35b` |
+| Android arm64 | `bionicle-gvoe69-android-arm64.apk` | `47df8d007e949c3702b85c4a334c47136ce64e8909799b69e7f529f4c2601786` |
 
 These record how the programs were made. They don't say how far the game has been played.
 
